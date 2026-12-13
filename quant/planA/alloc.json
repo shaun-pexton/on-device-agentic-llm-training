@@ -1,0 +1,796 @@
+{
+ "frac6_target": 0.15,
+ "avg_bits": 3.996698679471789,
+ "w6_frac": 0.15156062424969988,
+ "w3_frac": 0.30642256902761106,
+ "total_weights": 1310195712,
+ "bits": {
+  "model.layers.0.self_attn.qkv_proj": 6,
+  "model.layers.0.self_attn.o_proj": 6,
+  "model.layers.0.mlp.gate_up_proj": 3,
+  "model.layers.0.mlp.down_proj": 3,
+  "model.layers.1.self_attn.qkv_proj": 6,
+  "model.layers.1.self_attn.o_proj": 6,
+  "model.layers.1.mlp.gate_up_proj": 4,
+  "model.layers.1.mlp.down_proj": 6,
+  "model.layers.2.self_attn.qkv_proj": 6,
+  "model.layers.2.self_attn.o_proj": 4,
+  "model.layers.2.mlp.gate_up_proj": 4,
+  "model.layers.2.mlp.down_proj": 6,
+  "model.layers.3.self_attn.qkv_proj": 6,
+  "model.layers.3.self_attn.o_proj": 4,
+  "model.layers.3.mlp.gate_up_proj": 4,
+  "model.layers.3.mlp.down_proj": 3,
+  "model.layers.4.self_attn.qkv_proj": 6,
+  "model.layers.4.self_attn.o_proj": 4,
+  "model.layers.4.mlp.gate_up_proj": 4,
+  "model.layers.4.mlp.down_proj": 3,
+  "model.layers.5.self_attn.qkv_proj": 6,
+  "model.layers.5.self_attn.o_proj": 6,
+  "model.layers.5.mlp.gate_up_proj": 4,
+  "model.layers.5.mlp.down_proj": 3,
+  "model.layers.6.self_attn.qkv_proj": 6,
+  "model.layers.6.self_attn.o_proj": 6,
+  "model.layers.6.mlp.gate_up_proj": 3,
+  "model.layers.6.mlp.down_proj": 3,
+  "model.layers.7.self_attn.qkv_proj": 6,
+  "model.layers.7.self_attn.o_proj": 6,
+  "model.layers.7.mlp.gate_up_proj": 3,
+  "model.layers.7.mlp.down_proj": 4,
+  "model.layers.8.self_attn.qkv_proj": 6,
+  "model.layers.8.self_attn.o_proj": 6,
+  "model.layers.8.mlp.gate_up_proj": 4,
+  "model.layers.8.mlp.down_proj": 4,
+  "model.layers.9.self_attn.qkv_proj": 6,
+  "model.layers.9.self_attn.o_proj": 6,
+  "model.layers.9.mlp.gate_up_proj": 4,
+  "model.layers.9.mlp.down_proj": 4,
+  "model.layers.10.self_attn.qkv_proj": 6,
+  "model.layers.10.self_attn.o_proj": 6,
+  "model.layers.10.mlp.gate_up_proj": 4,
+  "model.layers.10.mlp.down_proj": 4,
+  "model.layers.11.self_attn.qkv_proj": 6,
+  "model.layers.11.self_attn.o_proj": 6,
+  "model.layers.11.mlp.gate_up_proj": 4,
+  "model.layers.11.mlp.down_proj": 4,
+  "model.layers.12.self_attn.qkv_proj": 6,
+  "model.layers.12.self_attn.o_proj": 6,
+  "model.layers.12.mlp.gate_up_proj": 4,
+  "model.layers.12.mlp.down_proj": 4,
+  "model.layers.13.self_attn.qkv_proj": 6,
+  "model.layers.13.self_attn.o_proj": 6,
+  "model.layers.13.mlp.gate_up_proj": 4,
+  "model.layers.13.mlp.down_proj": 4,
+  "model.layers.14.self_attn.qkv_proj": 6,
+  "model.layers.14.self_attn.o_proj": 6,
+  "model.layers.14.mlp.gate_up_proj": 4,
+  "model.layers.14.mlp.down_proj": 4,
+  "model.layers.15.self_attn.qkv_proj": 6,
+  "model.layers.15.self_attn.o_proj": 6,
+  "model.layers.15.mlp.gate_up_proj": 4,
+  "model.layers.15.mlp.down_proj": 4,
+  "model.layers.16.self_attn.qkv_proj": 6,
+  "model.layers.16.self_attn.o_proj": 6,
+  "model.layers.16.mlp.gate_up_proj": 4,
+  "model.layers.16.mlp.down_proj": 4,
+  "model.layers.17.self_attn.qkv_proj": 6,
+  "model.layers.17.self_attn.o_proj": 6,
+  "model.layers.17.mlp.gate_up_proj": 4,
+  "model.layers.17.mlp.down_proj": 4,
+  "model.layers.18.self_attn.qkv_proj": 6,
+  "model.layers.18.self_attn.o_proj": 6,
+  "model.layers.18.mlp.gate_up_proj": 4,
+  "model.layers.18.mlp.down_proj": 4,
+  "model.layers.19.self_attn.qkv_proj": 6,
+  "model.layers.19.self_attn.o_proj": 6,
+  "model.layers.19.mlp.gate_up_proj": 4,
+  "model.layers.19.mlp.down_proj": 4,
+  "model.layers.20.self_attn.qkv_proj": 6,
+  "model.layers.20.self_attn.o_proj": 6,
+  "model.layers.20.mlp.gate_up_proj": 4,
+  "model.layers.20.mlp.down_proj": 4,
+  "model.layers.21.self_attn.qkv_proj": 6,
+  "model.layers.21.self_attn.o_proj": 6,
+  "model.layers.21.mlp.gate_up_proj": 3,
+  "model.layers.21.mlp.down_proj": 3,
+  "model.layers.22.self_attn.qkv_proj": 6,
+  "model.layers.22.self_attn.o_proj": 4,
+  "model.layers.22.mlp.gate_up_proj": 3,
+  "model.layers.22.mlp.down_proj": 3,
+  "model.layers.23.self_attn.qkv_proj": 6,
+  "model.layers.23.self_attn.o_proj": 4,
+  "model.layers.23.mlp.gate_up_proj": 3,
+  "model.layers.23.mlp.down_proj": 3,
+  "model.layers.24.self_attn.qkv_proj": 6,
+  "model.layers.24.self_attn.o_proj": 4,
+  "model.layers.24.mlp.gate_up_proj": 3,
+  "model.layers.24.mlp.down_proj": 3,
+  "model.layers.25.self_attn.qkv_proj": 6,
+  "model.layers.25.self_attn.o_proj": 4,
+  "model.layers.25.mlp.gate_up_proj": 3,
+  "model.layers.25.mlp.down_proj": 3,
+  "model.layers.26.self_attn.qkv_proj": 6,
+  "model.layers.26.self_attn.o_proj": 3,
+  "model.layers.26.mlp.gate_up_proj": 3,
+  "model.layers.26.mlp.down_proj": 3,
+  "model.layers.27.self_attn.qkv_proj": 4,
+  "model.layers.27.self_attn.o_proj": 4,
+  "model.layers.27.mlp.gate_up_proj": 6,
+  "model.layers.27.mlp.down_proj": 6
+ },
+ "bits_map": "model.layers.0.self_attn.q_proj=6,model.layers.0.self_attn.k_proj=6,model.layers.0.self_attn.v_proj=6,model.layers.15.self_attn.o_proj=6,model.layers.19.self_attn.q_proj=6,model.layers.19.self_attn.k_proj=6,model.layers.19.self_attn.v_proj=6,model.layers.15.self_attn.q_proj=6,model.layers.15.self_attn.k_proj=6,model.layers.15.self_attn.v_proj=6,model.layers.16.self_attn.q_proj=6,model.layers.16.self_attn.k_proj=6,model.layers.16.self_attn.v_proj=6,model.layers.17.self_attn.q_proj=6,model.layers.17.self_attn.k_proj=6,model.layers.17.self_attn.v_proj=6,model.layers.16.self_attn.o_proj=6,model.layers.18.self_attn.q_proj=6,model.layers.18.self_attn.k_proj=6,model.layers.18.self_attn.v_proj=6,model.layers.11.self_attn.q_proj=6,model.layers.11.self_attn.k_proj=6,model.layers.11.self_attn.v_proj=6,model.layers.13.self_attn.q_proj=6,model.layers.13.self_attn.k_proj=6,model.layers.13.self_attn.v_proj=6,model.layers.14.self_attn.q_proj=6,model.layers.14.self_attn.k_proj=6,model.layers.14.self_attn.v_proj=6,model.layers.0.self_attn.o_proj=6,model.layers.1.mlp.down_proj=6,model.layers.9.self_attn.q_proj=6,model.layers.9.self_attn.k_proj=6,model.layers.9.self_attn.v_proj=6,model.layers.11.self_attn.o_proj=6,model.layers.10.self_attn.o_proj=6,model.layers.2.mlp.down_proj=6,model.layers.10.self_attn.q_proj=6,model.layers.10.self_attn.k_proj=6,model.layers.10.self_attn.v_proj=6,model.layers.18.self_attn.o_proj=6,model.layers.13.self_attn.o_proj=6,model.layers.27.mlp.down_proj=6,model.layers.12.self_attn.q_proj=6,model.layers.12.self_attn.k_proj=6,model.layers.12.self_attn.v_proj=6,model.layers.12.self_attn.o_proj=6,model.layers.7.self_attn.q_proj=6,model.layers.7.self_attn.k_proj=6,model.layers.7.self_attn.v_proj=6,model.layers.17.self_attn.o_proj=6,model.layers.14.self_attn.o_proj=6,model.layers.8.self_attn.q_proj=6,model.layers.8.self_attn.k_proj=6,model.layers.8.self_attn.v_proj=6,model.layers.5.self_attn.q_proj=6,model.layers.5.self_attn.k_proj=6,model.layers.5.self_attn.v_proj=6,model.layers.6.self_attn.q_proj=6,model.layers.6.self_attn.k_proj=6,model.layers.6.self_attn.v_proj=6,model.layers.20.self_attn.q_proj=6,model.layers.20.self_attn.k_proj=6,model.layers.20.self_attn.v_proj=6,model.layers.3.self_attn.q_proj=6,model.layers.3.self_attn.k_proj=6,model.layers.3.self_attn.v_proj=6,model.layers.19.self_attn.o_proj=6,model.layers.20.self_attn.o_proj=6,model.layers.9.self_attn.o_proj=6,model.layers.21.self_attn.q_proj=6,model.layers.21.self_attn.k_proj=6,model.layers.21.self_attn.v_proj=6,model.layers.27.mlp.gate_proj=6,model.layers.27.mlp.up_proj=6,model.layers.23.self_attn.q_proj=6,model.layers.23.self_attn.k_proj=6,model.layers.23.self_attn.v_proj=6,model.layers.4.self_attn.q_proj=6,model.layers.4.self_attn.k_proj=6,model.layers.4.self_attn.v_proj=6,model.layers.1.self_attn.o_proj=6,model.layers.2.self_attn.q_proj=6,model.layers.2.self_attn.k_proj=6,model.layers.2.self_attn.v_proj=6,model.layers.7.self_attn.o_proj=6,model.layers.8.self_attn.o_proj=6,model.layers.25.self_attn.q_proj=6,model.layers.25.self_attn.k_proj=6,model.layers.25.self_attn.v_proj=6,model.layers.21.self_attn.o_proj=6,model.layers.22.self_attn.q_proj=6,model.layers.22.self_attn.k_proj=6,model.layers.22.self_attn.v_proj=6,model.layers.24.self_attn.q_proj=6,model.layers.24.self_attn.k_proj=6,model.layers.24.self_attn.v_proj=6,model.layers.5.self_attn.o_proj=6,model.layers.1.self_attn.q_proj=6,model.layers.1.self_attn.k_proj=6,model.layers.1.self_attn.v_proj=6,model.layers.6.self_attn.o_proj=6,model.layers.26.self_attn.q_proj=6,model.layers.26.self_attn.k_proj=6,model.layers.26.self_attn.v_proj=6,model.layers.21.mlp.gate_proj=3,model.layers.21.mlp.up_proj=3,model.layers.7.mlp.gate_proj=3,model.layers.7.mlp.up_proj=3,model.layers.5.mlp.down_proj=3,model.layers.21.mlp.down_proj=3,model.layers.26.self_attn.o_proj=3,model.layers.6.mlp.down_proj=3,model.layers.6.mlp.gate_proj=3,model.layers.6.mlp.up_proj=3,model.layers.4.mlp.down_proj=3,model.layers.22.mlp.gate_proj=3,model.layers.22.mlp.up_proj=3,model.layers.3.mlp.down_proj=3,model.layers.22.mlp.down_proj=3,model.layers.0.mlp.down_proj=3,model.layers.26.mlp.down_proj=3,model.layers.23.mlp.gate_proj=3,model.layers.23.mlp.up_proj=3,model.layers.23.mlp.down_proj=3,model.layers.26.mlp.gate_proj=3,model.layers.26.mlp.up_proj=3,model.layers.24.mlp.gate_proj=3,model.layers.24.mlp.up_proj=3,model.layers.24.mlp.down_proj=3,model.layers.25.mlp.gate_proj=3,model.layers.25.mlp.up_proj=3,model.layers.25.mlp.down_proj=3,model.layers.0.mlp.gate_proj=3,model.layers.0.mlp.up_proj=3",
+ "units": {
+  "model.layers.0.self_attn.qkv_proj": {
+   "bits": 6,
+   "density": 1.0395151829569983e-06,
+   "numel": 3145728,
+   "rank": 0
+  },
+  "model.layers.0.self_attn.o_proj": {
+   "bits": 6,
+   "density": 4.990756779656778e-07,
+   "numel": 2359296,
+   "rank": 11
+  },
+  "model.layers.0.mlp.gate_up_proj": {
+   "bits": 3,
+   "density": 1.0692914416717392e-08,
+   "numel": 27525120,
+   "rank": 111
+  },
+  "model.layers.0.mlp.down_proj": {
+   "bits": 3,
+   "density": 2.992617157613717e-08,
+   "numel": 13762560,
+   "rank": 102
+  },
+  "model.layers.1.self_attn.qkv_proj": {
+   "bits": 6,
+   "density": 1.1187472755707868e-07,
+   "numel": 3145728,
+   "rank": 47
+  },
+  "model.layers.1.self_attn.o_proj": {
+   "bits": 6,
+   "density": 1.8154003819072702e-07,
+   "numel": 2359296,
+   "rank": 38
+  },
+  "model.layers.1.mlp.gate_up_proj": {
+   "bits": 4,
+   "density": 5.566055411725375e-08,
+   "numel": 27525120,
+   "rank": 85
+  },
+  "model.layers.1.mlp.down_proj": {
+   "bits": 6,
+   "density": 4.929580671985207e-07,
+   "numel": 13762560,
+   "rank": 12
+  },
+  "model.layers.2.self_attn.qkv_proj": {
+   "bits": 6,
+   "density": 1.7973505944135275e-07,
+   "numel": 3145728,
+   "rank": 39
+  },
+  "model.layers.2.self_attn.o_proj": {
+   "bits": 4,
+   "density": 7.767711585737772e-08,
+   "numel": 2359296,
+   "rank": 56
+  },
+  "model.layers.2.mlp.gate_up_proj": {
+   "bits": 4,
+   "density": 5.580812733779226e-08,
+   "numel": 27525120,
+   "rank": 84
+  },
+  "model.layers.2.mlp.down_proj": {
+   "bits": 6,
+   "density": 4.15675808475427e-07,
+   "numel": 13762560,
+   "rank": 16
+  },
+  "model.layers.3.self_attn.qkv_proj": {
+   "bits": 6,
+   "density": 2.551036188667768e-07,
+   "numel": 3145728,
+   "rank": 30
+  },
+  "model.layers.3.self_attn.o_proj": {
+   "bits": 4,
+   "density": 7.672489733935041e-08,
+   "numel": 2359296,
+   "rank": 58
+  },
+  "model.layers.3.mlp.gate_up_proj": {
+   "bits": 4,
+   "density": 6.465563323093386e-08,
+   "numel": 27525120,
+   "rank": 78
+  },
+  "model.layers.3.mlp.down_proj": {
+   "bits": 3,
+   "density": 3.811442906970048e-08,
+   "numel": 13762560,
+   "rank": 100
+  },
+  "model.layers.4.self_attn.qkv_proj": {
+   "bits": 6,
+   "density": 1.9860758516364547e-07,
+   "numel": 3145728,
+   "rank": 37
+  },
+  "model.layers.4.self_attn.o_proj": {
+   "bits": 4,
+   "density": 6.055708170016787e-08,
+   "numel": 2359296,
+   "rank": 80
+  },
+  "model.layers.4.mlp.gate_up_proj": {
+   "bits": 4,
+   "density": 7.009747075445426e-08,
+   "numel": 27525120,
+   "rank": 67
+  },
+  "model.layers.4.mlp.down_proj": {
+   "bits": 3,
+   "density": 4.2636561214533536e-08,
+   "numel": 13762560,
+   "rank": 98
+  },
+  "model.layers.5.self_attn.qkv_proj": {
+   "bits": 6,
+   "density": 3.163706161766606e-07,
+   "numel": 3145728,
+   "rank": 27
+  },
+  "model.layers.5.self_attn.o_proj": {
+   "bits": 6,
+   "density": 1.2618150577272337e-07,
+   "numel": 2359296,
+   "rank": 46
+  },
+  "model.layers.5.mlp.gate_up_proj": {
+   "bits": 4,
+   "density": 6.972442998124744e-08,
+   "numel": 27525120,
+   "rank": 68
+  },
+  "model.layers.5.mlp.down_proj": {
+   "bits": 3,
+   "density": 4.508366604168038e-08,
+   "numel": 13762560,
+   "rank": 93
+  },
+  "model.layers.6.self_attn.qkv_proj": {
+   "bits": 6,
+   "density": 2.944540946436886e-07,
+   "numel": 3145728,
+   "rank": 28
+  },
+  "model.layers.6.self_attn.o_proj": {
+   "bits": 6,
+   "density": 9.439293240724706e-08,
+   "numel": 2359296,
+   "rank": 48
+  },
+  "model.layers.6.mlp.gate_up_proj": {
+   "bits": 3,
+   "density": 4.410426208173461e-08,
+   "numel": 27525120,
+   "rank": 97
+  },
+  "model.layers.6.mlp.down_proj": {
+   "bits": 3,
+   "density": 4.463431081451623e-08,
+   "numel": 13762560,
+   "rank": 96
+  },
+  "model.layers.7.self_attn.qkv_proj": {
+   "bits": 6,
+   "density": 3.656873075870163e-07,
+   "numel": 3145728,
+   "rank": 23
+  },
+  "model.layers.7.self_attn.o_proj": {
+   "bits": 6,
+   "density": 1.7590297360461028e-07,
+   "numel": 2359296,
+   "rank": 40
+  },
+  "model.layers.7.mlp.gate_up_proj": {
+   "bits": 3,
+   "density": 4.84352488071664e-08,
+   "numel": 27525120,
+   "rank": 92
+  },
+  "model.layers.7.mlp.down_proj": {
+   "bits": 4,
+   "density": 5.0531298113525715e-08,
+   "numel": 13762560,
+   "rank": 89
+  },
+  "model.layers.8.self_attn.qkv_proj": {
+   "bits": 6,
+   "density": 3.211101175635104e-07,
+   "numel": 3145728,
+   "rank": 26
+  },
+  "model.layers.8.self_attn.o_proj": {
+   "bits": 6,
+   "density": 1.70518558107749e-07,
+   "numel": 2359296,
+   "rank": 41
+  },
+  "model.layers.8.mlp.gate_up_proj": {
+   "bits": 4,
+   "density": 5.210174881957467e-08,
+   "numel": 27525120,
+   "rank": 88
+  },
+  "model.layers.8.mlp.down_proj": {
+   "bits": 4,
+   "density": 5.888251090224354e-08,
+   "numel": 13762560,
+   "rank": 82
+  },
+  "model.layers.9.self_attn.qkv_proj": {
+   "bits": 6,
+   "density": 4.461182050876818e-07,
+   "numel": 3145728,
+   "rank": 13
+  },
+  "model.layers.9.self_attn.o_proj": {
+   "bits": 6,
+   "density": 2.2800598488502662e-07,
+   "numel": 2359296,
+   "rank": 33
+  },
+  "model.layers.9.mlp.gate_up_proj": {
+   "bits": 4,
+   "density": 5.5843747417019985e-08,
+   "numel": 27525120,
+   "rank": 83
+  },
+  "model.layers.9.mlp.down_proj": {
+   "bits": 4,
+   "density": 5.9200029732063465e-08,
+   "numel": 13762560,
+   "rank": 81
+  },
+  "model.layers.10.self_attn.qkv_proj": {
+   "bits": 6,
+   "density": 4.0877363278459404e-07,
+   "numel": 3145728,
+   "rank": 17
+  },
+  "model.layers.10.self_attn.o_proj": {
+   "bits": 6,
+   "density": 4.240115615402333e-07,
+   "numel": 2359296,
+   "rank": 15
+  },
+  "model.layers.10.mlp.gate_up_proj": {
+   "bits": 4,
+   "density": 6.457468640057683e-08,
+   "numel": 27525120,
+   "rank": 79
+  },
+  "model.layers.10.mlp.down_proj": {
+   "bits": 4,
+   "density": 6.588818721519644e-08,
+   "numel": 13762560,
+   "rank": 71
+  },
+  "model.layers.11.self_attn.qkv_proj": {
+   "bits": 6,
+   "density": 5.521788016166461e-07,
+   "numel": 3145728,
+   "rank": 8
+  },
+  "model.layers.11.self_attn.o_proj": {
+   "bits": 6,
+   "density": 4.3063147467496385e-07,
+   "numel": 2359296,
+   "rank": 14
+  },
+  "model.layers.11.mlp.gate_up_proj": {
+   "bits": 4,
+   "density": 6.725847398693324e-08,
+   "numel": 27525120,
+   "rank": 69
+  },
+  "model.layers.11.mlp.down_proj": {
+   "bits": 4,
+   "density": 7.215685884872485e-08,
+   "numel": 13762560,
+   "rank": 63
+  },
+  "model.layers.12.self_attn.qkv_proj": {
+   "bits": 6,
+   "density": 3.859144348049157e-07,
+   "numel": 3145728,
+   "rank": 21
+  },
+  "model.layers.12.self_attn.o_proj": {
+   "bits": 6,
+   "density": 3.8547212024907923e-07,
+   "numel": 2359296,
+   "rank": 22
+  },
+  "model.layers.12.mlp.gate_up_proj": {
+   "bits": 4,
+   "density": 7.019017345798214e-08,
+   "numel": 27525120,
+   "rank": 66
+  },
+  "model.layers.12.mlp.down_proj": {
+   "bits": 4,
+   "density": 7.476232417842295e-08,
+   "numel": 13762560,
+   "rank": 61
+  },
+  "model.layers.13.self_attn.qkv_proj": {
+   "bits": 6,
+   "density": 5.299872096335963e-07,
+   "numel": 3145728,
+   "rank": 9
+  },
+  "model.layers.13.self_attn.o_proj": {
+   "bits": 6,
+   "density": 4.005929327417709e-07,
+   "numel": 2359296,
+   "rank": 19
+  },
+  "model.layers.13.mlp.gate_up_proj": {
+   "bits": 4,
+   "density": 6.558572420610194e-08,
+   "numel": 27525120,
+   "rank": 73
+  },
+  "model.layers.13.mlp.down_proj": {
+   "bits": 4,
+   "density": 6.495068676937745e-08,
+   "numel": 13762560,
+   "rank": 76
+  },
+  "model.layers.14.self_attn.qkv_proj": {
+   "bits": 6,
+   "density": 5.258585083544065e-07,
+   "numel": 3145728,
+   "rank": 10
+  },
+  "model.layers.14.self_attn.o_proj": {
+   "bits": 6,
+   "density": 3.4628882748469935e-07,
+   "numel": 2359296,
+   "rank": 25
+  },
+  "model.layers.14.mlp.gate_up_proj": {
+   "bits": 4,
+   "density": 7.195486142887581e-08,
+   "numel": 27525120,
+   "rank": 64
+  },
+  "model.layers.14.mlp.down_proj": {
+   "bits": 4,
+   "density": 6.706224254110883e-08,
+   "numel": 13762560,
+   "rank": 70
+  },
+  "model.layers.15.self_attn.qkv_proj": {
+   "bits": 6,
+   "density": 6.095614397320318e-07,
+   "numel": 3145728,
+   "rank": 3
+  },
+  "model.layers.15.self_attn.o_proj": {
+   "bits": 6,
+   "density": 6.765889783654607e-07,
+   "numel": 2359296,
+   "rank": 1
+  },
+  "model.layers.15.mlp.gate_up_proj": {
+   "bits": 4,
+   "density": 8.25375825295589e-08,
+   "numel": 27525120,
+   "rank": 53
+  },
+  "model.layers.15.mlp.down_proj": {
+   "bits": 4,
+   "density": 8.301214687355877e-08,
+   "numel": 13762560,
+   "rank": 52
+  },
+  "model.layers.16.self_attn.qkv_proj": {
+   "bits": 6,
+   "density": 6.025406619892721e-07,
+   "numel": 3145728,
+   "rank": 4
+  },
+  "model.layers.16.self_attn.o_proj": {
+   "bits": 6,
+   "density": 5.748420437463756e-07,
+   "numel": 2359296,
+   "rank": 6
+  },
+  "model.layers.16.mlp.gate_up_proj": {
+   "bits": 4,
+   "density": 8.620061136091113e-08,
+   "numel": 27525120,
+   "rank": 51
+  },
+  "model.layers.16.mlp.down_proj": {
+   "bits": 4,
+   "density": 8.030039974767385e-08,
+   "numel": 13762560,
+   "rank": 54
+  },
+  "model.layers.17.self_attn.qkv_proj": {
+   "bits": 6,
+   "density": 5.84075354182141e-07,
+   "numel": 3145728,
+   "rank": 5
+  },
+  "model.layers.17.self_attn.o_proj": {
+   "bits": 6,
+   "density": 3.5621269749706437e-07,
+   "numel": 2359296,
+   "rank": 24
+  },
+  "model.layers.17.mlp.gate_up_proj": {
+   "bits": 4,
+   "density": 8.779372046540838e-08,
+   "numel": 27525120,
+   "rank": 49
+  },
+  "model.layers.17.mlp.down_proj": {
+   "bits": 4,
+   "density": 7.189620054386647e-08,
+   "numel": 13762560,
+   "rank": 65
+  },
+  "model.layers.18.self_attn.qkv_proj": {
+   "bits": 6,
+   "density": 5.552360589020325e-07,
+   "numel": 3145728,
+   "rank": 7
+  },
+  "model.layers.18.self_attn.o_proj": {
+   "bits": 6,
+   "density": 4.013761668787228e-07,
+   "numel": 2359296,
+   "rank": 18
+  },
+  "model.layers.18.mlp.gate_up_proj": {
+   "bits": 4,
+   "density": 8.658254019046343e-08,
+   "numel": 27525120,
+   "rank": 50
+  },
+  "model.layers.18.mlp.down_proj": {
+   "bits": 4,
+   "density": 6.587276537805164e-08,
+   "numel": 13762560,
+   "rank": 72
+  },
+  "model.layers.19.self_attn.qkv_proj": {
+   "bits": 6,
+   "density": 6.121298381816532e-07,
+   "numel": 3145728,
+   "rank": 2
+  },
+  "model.layers.19.self_attn.o_proj": {
+   "bits": 6,
+   "density": 2.4597705273358795e-07,
+   "numel": 2359296,
+   "rank": 31
+  },
+  "model.layers.19.mlp.gate_up_proj": {
+   "bits": 4,
+   "density": 7.39366739971455e-08,
+   "numel": 27525120,
+   "rank": 62
+  },
+  "model.layers.19.mlp.down_proj": {
+   "bits": 4,
+   "density": 6.544827074750649e-08,
+   "numel": 13762560,
+   "rank": 74
+  },
+  "model.layers.20.self_attn.qkv_proj": {
+   "bits": 6,
+   "density": 2.855407965731142e-07,
+   "numel": 3145728,
+   "rank": 29
+  },
+  "model.layers.20.self_attn.o_proj": {
+   "bits": 6,
+   "density": 2.4428621023876444e-07,
+   "numel": 2359296,
+   "rank": 32
+  },
+  "model.layers.20.mlp.gate_up_proj": {
+   "bits": 4,
+   "density": 5.2103869349781126e-08,
+   "numel": 27525120,
+   "rank": 87
+  },
+  "model.layers.20.mlp.down_proj": {
+   "bits": 4,
+   "density": 5.0174744186152876e-08,
+   "numel": 13762560,
+   "rank": 90
+  },
+  "model.layers.21.self_attn.qkv_proj": {
+   "bits": 6,
+   "density": 2.1887576296931048e-07,
+   "numel": 3145728,
+   "rank": 34
+  },
+  "model.layers.21.self_attn.o_proj": {
+   "bits": 6,
+   "density": 1.413569307039274e-07,
+   "numel": 2359296,
+   "rank": 43
+  },
+  "model.layers.21.mlp.gate_up_proj": {
+   "bits": 3,
+   "density": 4.9094302181008274e-08,
+   "numel": 27525120,
+   "rank": 91
+  },
+  "model.layers.21.mlp.down_proj": {
+   "bits": 3,
+   "density": 4.497590877132602e-08,
+   "numel": 13762560,
+   "rank": 94
+  },
+  "model.layers.22.self_attn.qkv_proj": {
+   "bits": 6,
+   "density": 1.3733428930892416e-07,
+   "numel": 3145728,
+   "rank": 44
+  },
+  "model.layers.22.self_attn.o_proj": {
+   "bits": 4,
+   "density": 6.471965036610319e-08,
+   "numel": 2359296,
+   "rank": 77
+  },
+  "model.layers.22.mlp.gate_up_proj": {
+   "bits": 3,
+   "density": 4.187952618279707e-08,
+   "numel": 27525120,
+   "rank": 99
+  },
+  "model.layers.22.mlp.down_proj": {
+   "bits": 3,
+   "density": 3.7502869172423763e-08,
+   "numel": 13762560,
+   "rank": 101
+  },
+  "model.layers.23.self_attn.qkv_proj": {
+   "bits": 6,
+   "density": 2.0409698540084625e-07,
+   "numel": 3145728,
+   "rank": 36
+  },
+  "model.layers.23.self_attn.o_proj": {
+   "bits": 4,
+   "density": 7.586000457772887e-08,
+   "numel": 2359296,
+   "rank": 60
+  },
+  "model.layers.23.mlp.gate_up_proj": {
+   "bits": 3,
+   "density": 2.532801143155603e-08,
+   "numel": 27525120,
+   "rank": 104
+  },
+  "model.layers.23.mlp.down_proj": {
+   "bits": 3,
+   "density": 2.5291982484410053e-08,
+   "numel": 13762560,
+   "rank": 105
+  },
+  "model.layers.24.self_attn.qkv_proj": {
+   "bits": 6,
+   "density": 1.2700891991863655e-07,
+   "numel": 3145728,
+   "rank": 45
+  },
+  "model.layers.24.self_attn.o_proj": {
+   "bits": 4,
+   "density": 6.506513176703429e-08,
+   "numel": 2359296,
+   "rank": 75
+  },
+  "model.layers.24.mlp.gate_up_proj": {
+   "bits": 3,
+   "density": 2.3617653780094437e-08,
+   "numel": 27525120,
+   "rank": 107
+  },
+  "model.layers.24.mlp.down_proj": {
+   "bits": 3,
+   "density": 2.3359634819068258e-08,
+   "numel": 13762560,
+   "rank": 108
+  },
+  "model.layers.25.self_attn.qkv_proj": {
+   "bits": 6,
+   "density": 1.4774324956328988e-07,
+   "numel": 3145728,
+   "rank": 42
+  },
+  "model.layers.25.self_attn.o_proj": {
+   "bits": 4,
+   "density": 5.563465515729818e-08,
+   "numel": 2359296,
+   "rank": 86
+  },
+  "model.layers.25.mlp.gate_up_proj": {
+   "bits": 3,
+   "density": 2.2481708756148868e-08,
+   "numel": 27525120,
+   "rank": 109
+  },
+  "model.layers.25.mlp.down_proj": {
+   "bits": 3,
+   "density": 1.860241364977663e-08,
+   "numel": 13762560,
+   "rank": 110
+  },
+  "model.layers.26.self_attn.qkv_proj": {
+   "bits": 6,
+   "density": 7.881485031243997e-08,
+   "numel": 3145728,
+   "rank": 55
+  },
+  "model.layers.26.self_attn.o_proj": {
+   "bits": 3,
+   "density": 4.468027787887246e-08,
+   "numel": 2359296,
+   "rank": 95
+  },
+  "model.layers.26.mlp.gate_up_proj": {
+   "bits": 3,
+   "density": 2.5013519527059217e-08,
+   "numel": 27525120,
+   "rank": 106
+  },
+  "model.layers.26.mlp.down_proj": {
+   "bits": 3,
+   "density": 2.963522152217181e-08,
+   "numel": 13762560,
+   "rank": 103
+  },
+  "model.layers.27.self_attn.qkv_proj": {
+   "bits": 4,
+   "density": 7.755772855933928e-08,
+   "numel": 3145728,
+   "rank": 57
+  },
+  "model.layers.27.self_attn.o_proj": {
+   "bits": 4,
+   "density": 7.609569554290002e-08,
+   "numel": 2359296,
+   "rank": 59
+  },
+  "model.layers.27.mlp.gate_up_proj": {
+   "bits": 6,
+   "density": 2.131300793300982e-07,
+   "numel": 27525120,
+   "rank": 35
+  },
+  "model.layers.27.mlp.down_proj": {
+   "bits": 6,
+   "density": 3.918766983235866e-07,
+   "numel": 13762560,
+   "rank": 20
+  }
+ }
+}

@@ -1,0 +1,28 @@
+[project]
+name = "agentzo"
+version = "0.1.0"
+description = "Agent-guided forward-only training of quantized LLMs under a phone's memory budget"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.2", "numpy"]
+
+[project.optional-dependencies]
+# Linux + NVIDIA only. transformers 5 removed an attribute that vLLM 0.11.0 reads.
+gpu = ["vllm==0.11.0", "transformers>=4.56,<5", "ray", "tensorboard", "pandas"]
+agent = ["anthropic>=1.0", "openai>=3.60"]   # --agent llm through the Anthropic or OpenAI API
+quant = ["accelerate"]                       # quant/: building the checkpoints
+plot = ["matplotlib"]                        # agentzo.analyze --plot, agentzo.figures, results/plot_*.py
+dev = ["pytest>=7", "pandas"]
+
+[project.scripts]
+agentzo = "agentzo.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
