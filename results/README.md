@@ -14,9 +14,11 @@ The allocation figure reads `quant/planA/alloc.json`, the Countdown allocation.
 
 ## Countdown
 
-Each run had a budget of 1M evaluations. The table gives each seed's last reported test accuracy on
+Each run had a cap of 1M evaluations. The table gives each seed's last reported test accuracy on
 the same 1,500 held-out Countdown problems (problem 700 onward). Hours include optimizer steps and
-agent turns on an H200.
+agent turns on an H200. Public GPTQ plain QES seed 0 ends at 900k evaluations, and public GPTQ agent
+seed 2 ends at 802k. Their final scores and times come from those reports; plots carry the last
+accuracy forward when no later report is available.
 
 | Arm | Checkpoint | Optimizer | Seed 0 | Seed 1 | Seed 2 | Mean ± s.d. | Hours (per seed) |
 |---|---|---|---|---|---|---|---|
