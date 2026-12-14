@@ -82,7 +82,7 @@ recorded.
 
 ## Results
 
-All arms are compared at the same evaluation budget (one evaluation is one example scored by one
+All arms are assigned the same evaluation budget for each task (one evaluation is one example scored by one
 population member). The agent is Claude Opus 5.5 at high effort. Runs were made on NVIDIA H200 GPUs;
 hours are optimizer steps plus agent turns.
 
@@ -99,7 +99,7 @@ test accuracy on 1,500 held-out problems for seeds 0–2. The agent takes a turn
 Every checkpoint averages 4.0 bits per weight across its quantized linear layers. The embeddings stay in 16 bits,
 as in Qwen's file.
 
-**The agent improves early learning and final mean accuracy at the same evaluation budget.**
+**The agent improves early learning and final mean accuracy under the same evaluation cap.**
 At 200k evaluations (one fifth of the budget), the mixed-bit model averaged **9.6%** test accuracy
 with the agent versus **1.5%** with plain QES. The agent also led on the public checkpoint
 (11.8% vs. 6.0%) and our GPTQ checkpoint (5.9% vs. 0.1%).
@@ -114,6 +114,10 @@ with the agent versus **1.5%** with plain QES. The agent also led on the public 
 | our GPTQ, 4 bits | agent | 0.1% | 6.4 ± 4.8% | 7.1 |
 | data-chosen mixed-bit (ours) | plain QES | 0.4% | 13.4 ± 1.6% | **2.7** |
 | data-chosen mixed-bit (ours) | agent | 0.4% | **15.7 ± 1.9%** | 3.8 |
+
+Final scores use each seed's last available test report under the 1M-evaluation cap. Two public GPTQ
+runs end early: plain QES seed 0 at 900k evaluations and agent seed 2 at 802k. When a run has no later
+report, the training curve carries its last accuracy forward.
 
 - **Highest final mean accuracy with the agent.** On mixed-bit, agent guidance raises final mean
   accuracy from 13.44% to 15.73%, a gain of 2.29 percentage points. The average GPU time to the final
