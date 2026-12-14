@@ -28,7 +28,7 @@ ARMS = [  # key in the JSON, label, colour, agent?
     ("agent_gptq", "our GPTQ (4-bit) + agentic opt (ours)", BLUE, True),
     ("agent_planA", "data-chosen mixed-bit + agentic opt (ours)", RED, True),
 ]
-LABEL_PLACE = {"none_planA": "right", "agent_stock": "above"}
+LABEL_PLACE = {"none_planA": "right", "agent_planA": "upper_right", "agent_stock": "above"}
 INK, INK2, GRID, AXIS = "#40464C", "#666666", "#e7e7e7", "#c2c2c2"
 STEP = 50_000
 GRIDX = list(range(0, 1_000_001, STEP))
@@ -88,11 +88,11 @@ def main(srcs, dst, autoscale=False):
         handles.append(Line2D([], [], color=colour, linewidth=3.5, linestyle=ls, marker="o",
                               markersize=13, markerfacecolor=face, markeredgecolor=colour,
                               markeredgewidth=2.5, label=label))
-        # Direct label on each arm mean in (b): to its left by default, above it on the floor, and elsewhere where
-        # two arms' means sit at nearly the same time (planA with and without the agent; stock likewise).
+        # Keep mean labels clear of the other means and individual seeds in (b).
         place = "above" if ma < 1 else LABEL_PLACE.get(key, "left")
         offset, va, ha = {"left": ((-16, 0), "center", "right"), "right": ((16, 0), "center", "left"),
-                          "above": ((0, 18), "bottom", "center"), "below": ((0, -18), "top", "center")}[place]
+                          "above": ((0, 18), "bottom", "center"), "below": ((0, -18), "top", "center"),
+                          "upper_right": ((16, 18), "bottom", "left")}[place]
         bx.annotate(f"{ma:.1f}%", (mh, ma), xytext=offset, textcoords="offset points", va=va, ha=ha,
                     fontsize=20, color=INK)
 

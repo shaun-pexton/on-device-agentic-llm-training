@@ -4,7 +4,8 @@ The Countdown and LaMP-2 experiments use Qwen2.5-1.5B-Instruct.
 
 | File | What |
 |---|---|
-| `countdown.json` | Per Countdown arm and run: test accuracy every 50k evaluations, hours, agent tokens and turns, and the final report (written by `experiments/countdown/compare.py --shared`) |
+| `countdown.json` | Per Countdown arm and run: test accuracy every 50k evaluations, available hours, agent tokens and turns, and the final report. Uses the schema written by `experiments/countdown/compare.py --shared`; the mixed-bit plain-QES correction is described below. |
+| `countdown_mixed_qes.csv` | Author-supplied corrected mixed-bit plain-QES accuracies for seeds 0-2, with the reported mean and sample s.d.; all accuracy columns are percentages. |
 | `lamp.json` | Per LaMP-2 arm: macro-F1 and tag accuracy curves (mean and s.d. over seeds), and per user and seed the final metrics, hours, agent turns and optimizer memory (written by `experiments/lamp/lamp_figures.py`) |
 | `lamp_baseline.json` | Always answering each user's favourite training tag: accuracy and macro-F1 per user |
 | `plot_countdown.py`, `plot_lamp.py`, `plot_allocation.py` | Draw `countdown.png`, `lamp.png` and `allocation.png` (`python results/plot_countdown.py`, and so on) |
@@ -21,10 +22,34 @@ agent turns on an H200.
 |---|---|---|---|---|---|---|---|
 | `none_stock` | public GPTQ-Int4 | plain QES | 13.00% | 15.00% | 12.07% | 13.36 ± 1.50% | 9.6 / 9.7 / 9.8 |
 | `none_gptq` | our GPTQ | plain QES | 0.33% | 0.00% | 0.07% | 0.13 ± 0.18% | 9.4 / 8.8 / 10.0 |
-| `none_planA` | mixed-bit (planA) | plain QES | 17.20% | 14.53% | 17.27% | 16.33 ± 1.56% | 4.8 / 2.0 / 4.5 |
+| `none_planA` | mixed-bit (planA) | plain QES | 12.27% | 15.27% | 12.80% | 13.44 ± 1.60% | 3.57 / 2.29 / 2.10 |
 | `agent_stock` | public GPTQ-Int4 | agent | 14.27% | 15.80% | 13.73% | 14.60 ± 1.07% | 9.3 / 10.3 / 9.7 |
 | `agent_gptq` | our GPTQ | agent | 10.20% | 8.00% | 1.07% | 6.42 ± 4.77% | 7.9 / 5.1 / 8.4 |
-| `agent_planA` | mixed-bit (planA) | agent | 17.67% | 13.93% | 15.60% | 15.73 ± 1.87% | 3.1 / 2.7 / 5.5 |
+| `agent_planA` | mixed-bit (planA) | agent | 17.67% | 13.93% | 15.60% | **15.73 ± 1.87%** | 3.1 / 2.7 / 5.5 |
+
+### Corrected mixed-bit plain-QES results
+
+The author supplied corrected results for `none_planA` on 2026-12-13. The 21 reports at 50k-evaluation
+intervals are preserved in [countdown_mixed_qes.csv](countdown_mixed_qes.csv). These replace that arm's
+accuracy curves and final reports in `countdown.json`; the other five arms are unchanged. Each CSV
+accuracy uniquely identifies an integer correct-answer count out of 1,500 test problems. The JSON
+stores that count divided by 1,500 so that averaging the rounded per-seed percentages does not change
+the reported means or sample standard deviations.
+
+The supplied final GPU times for seeds 0-2 are 3.57 / 2.29 / 2.10 h. Intermediate timings and final
+generation lengths were not supplied, so the corrected runs' `hours` maps contain only evaluation 0
+and the final report, and `tokens_per_eval_last` is `null`. The old runs' intermediate timings and
+generation lengths are not retained. The supplied aggregate GPU time is 2.66 h; averaging the rounded
+per-seed times gives 2.65 h. Both round to 2.7 h in the main results table. The figure averages the
+available per-seed times.
+
+With the correction, mixed-bit plain QES finishes near public GPTQ's plain-QES mean accuracy
+(13.44% versus 13.36%) in less GPU time (2.7 versus 9.7 h). Mixed-bit with the agent has the highest
+final mean accuracy (15.73%) and takes 3.8 h. Its first 10% crossings occur at 300k / 200k / 150k
+evaluations, against 700k / 500k / 650k for plain QES. These first crossings average about 217k and
+617k evaluations, respectively; they do not establish a sustained accuracy level.
+
+### Evaluation notes
 
 - **Independent check.** We rebuilt each `agent_planA` run from its journal, verified each recorded
   weight checksum and saved the trained weights as bf16 for scoring on a fresh vLLM load

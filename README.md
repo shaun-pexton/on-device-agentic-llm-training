@@ -32,9 +32,9 @@ We combine two ideas:
 
 The forward-only optimizer is QES (quantized evolution strategies, [Xu et al.,
 2026](https://arxiv.org/abs/2602.03120)), which perturbs the integer weights directly and moves toward
-the perturbations that score better. Our hypothesis: mixed-precision quantization plus agentic
-optimization matches plain forward-only training's accuracy with fewer on-device evaluations and in
-less time, within a phone's memory.
+the perturbations that score better. We evaluate whether mixed-precision quantization and agentic
+optimization improve task performance and reduce the evaluations needed to reach a target score,
+within a phone's memory budget. We report GPU time separately from evaluation counts.
 
 ## Reproducing the results
 
@@ -45,7 +45,7 @@ dependencies for the selected command.
 | Command | What it runs | What it produces |
 |---|---|---|
 | `scripts/reproduce.sh quick` | Train a toy 4-bit model on CPU with the bandit controller, then replay its journal and verify the weight checksums. No GPU or agent account is needed. | A new toy run and the Countdown, LaMP-2 and bit-allocation figures, redrawn from the released data. |
-| `scripts/reproduce.sh paper` | Build the checkpoints and run the main Countdown and LaMP-2 comparisons sequentially on one Linux NVIDIA GPU. The 63 published runs took about 149 H200 GPU-hours in total, excluding checkpoint construction and periodic test scoring. | Run journals and metrics, fresh Countdown and LaMP-2 result tables (JSON), and figures drawn from those runs and the rebuilt allocation. |
+| `scripts/reproduce.sh paper` | Build the checkpoints and run the main Countdown and LaMP-2 comparisons sequentially on one Linux NVIDIA GPU. The 63 published runs took about 146 H200 GPU-hours in total, excluding checkpoint construction and periodic test scoring. | Run journals and metrics, fresh Countdown and LaMP-2 result tables (JSON), and figures drawn from those runs and the rebuilt allocation. |
 
 For `paper`, install Claude Code and provide a Claude subscription token with access to the reported agent model
 (`claude-opus-5-5`). The script checks sign-in before building checkpoints and downloads the required data.
@@ -99,9 +99,9 @@ test accuracy on 1,500 held-out problems for seeds 0–2. The agent takes a turn
 Every checkpoint averages 4.0 bits per weight across its quantized linear layers. The embeddings stay in 16 bits,
 as in Qwen's file.
 
-**The model learns more quickly with the agent, which matters when a phone has limited time to train.**
+**The agent improves early learning and final mean accuracy at the same evaluation budget.**
 At 200k evaluations (one fifth of the budget), the mixed-bit model averaged **9.6%** test accuracy
-with the agent versus **2.6%** with plain QES. The agent also led on the public checkpoint
+with the agent versus **1.5%** with plain QES. The agent also led on the public checkpoint
 (11.8% vs. 6.0%) and our GPTQ checkpoint (5.9% vs. 0.1%).
 
 ![Countdown test accuracy](results/countdown.png)
@@ -112,13 +112,18 @@ with the agent versus **2.6%** with plain QES. The agent also led on the public 
 | public GPTQ-Int4 (Qwen) | agent | 3.7% | 14.6 ± 1.1% | 9.8 |
 | our GPTQ, 4 bits | plain QES | 0.1% | 0.1 ± 0.2% | 9.4 |
 | our GPTQ, 4 bits | agent | 0.1% | 6.4 ± 4.8% | 7.1 |
-| data-chosen mixed-bit (ours) | plain QES | 0.4% | **16.3 ± 1.6%** | **3.8** |
-| data-chosen mixed-bit (ours) | agent | 0.4% | 15.7 ± 1.9% | **3.8** |
+| data-chosen mixed-bit (ours) | plain QES | 0.4% | 13.4 ± 1.6% | **2.7** |
+| data-chosen mixed-bit (ours) | agent | 0.4% | **15.7 ± 1.9%** | 3.8 |
 
-- **More accurate at the same size.** The mixed-bit model reaches 16.3%, against 13.4% for plain QES
-  on the public 4-bit model, from a far lower start (0.4% against 3.7%).
-- **2.5x less time.** With the same evaluation budget, plain QES takes 3.8 h on the mixed-bit model
-  and 9.7 h on the public model. In those 3.8 h, plain QES on the public model reaches 9%.
+- **Highest final mean accuracy with the agent.** On mixed-bit, agent guidance raises final mean
+  accuracy from 13.44% to 15.73%, a gain of 2.29 percentage points. The average GPU time to the final
+  report increases from 2.7 to 3.8 h.
+- **Less GPU time for similar final mean accuracy.** Plain QES reaches 13.44% on mixed-bit in 2.7 h,
+  compared with 13.36% in 9.7 h on the public 4-bit model. Both checkpoints average 4.0 bits per weight.
+- **Fewer evaluations to the target with the agent.** On mixed-bit, the three agent-guided runs
+  first reach 10% accuracy at 300k / 200k / 150k evaluations, against 700k / 500k / 650k for plain QES.
+  The averages of these first crossings are approximately 217k and 617k evaluations, respectively.
+  These are first observed crossings, rather than a sustained accuracy level.
 
 ### LaMP-2 personalization
 

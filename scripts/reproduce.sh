@@ -3,7 +3,7 @@ set -euo pipefail
 usage() { echo "Usage: scripts/reproduce.sh {quick|paper} [work-directory]"; }
 case ${1:-} in
   -h|--help) usage; exit 0 ;;
-  quick) deps=(--with-editable ".[plot]" --with "matplotlib==3.8.0") ;;  # release figure renderer
+  quick) deps=(--with-editable ".[plot]" --with "matplotlib==3.8.0" --with "numpy<2") ;;  # release figure renderer
   paper) deps=(--with-editable ".[gpu,quant,plot]")
     if [[ $(uname -s) != Linux ]]; then
       echo "paper requires Linux and an NVIDIA GPU. Use quick for the CPU example." >&2
