@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Training Quantized LLMs on Mobile Phones Using Agentic Optimization"
+type: software
+authors:
+  - family-names: Kim
+    given-names: Benjamin D.
+    affiliation: MIT RLE
+  - family-names: Pexton
+    given-names: Shaun
+    affiliation: MIT RLE
+  - family-names: Takehi
+    given-names: Rikiya
+    affiliation: MIT CSAIL
+  - family-names: Teoh
+    given-names: Jayden
+    affiliation: MIT CSAIL
+repository-code: "https://github.com/shaun-pexton/on-device-agentic-llm-training"
+license: MIT
+date-released: 2026-12-13

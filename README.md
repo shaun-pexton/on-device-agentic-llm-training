@@ -223,6 +223,19 @@ docs/design.md        how it works
   coordinates. arXiv:2611.04797, 2026.
 - Malladi et al. Fine-tuning language models with just forward passes. NeurIPS 2023.
 
+## Citation
+
+If you use this code, please cite:
+
+```bibtex
+@misc{kim2026agentic,
+  title        = {Training Quantized {LLMs} on Mobile Phones Using Agentic Optimization},
+  author       = {Kim, Benjamin D. and Pexton, Shaun and Takehi, Rikiya and Teoh, Jayden},
+  year         = {2026},
+  howpublished = {\url{https://github.com/shaun-pexton/on-device-agentic-llm-training}}
+}
+```
+
 ## License
 
 The project's original code is available under the [MIT License](LICENSE). The Marlin layout tables in
